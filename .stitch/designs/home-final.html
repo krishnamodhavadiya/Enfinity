@@ -1,0 +1,1499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ENFINITY â€” Built Without Limitsâ„¢</title>
+  <meta name="description" content="ENFINITY provides a new perspective on premium streetwear and performance apparel. Engineered to move. Designed for life. Shop the latest collections." />
+  <meta property="og:title" content="ENFINITY â€” Built Without Limitsâ„¢" />
+  <meta property="og:description" content="Premium streetwear engineered to move. Designed for life. Explore the ENFINITY collection." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,700;0,900;1,700&display=swap" rel="stylesheet" />
+  <style>
+/* â”€â”€ RESET & BASE â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --black:      #0a0a0a;
+  --charcoal:   #1a1a1a;
+  --dark:       #111111;
+  --crimson:    #8B1A1A;
+  --crimson-l:  #C0392B;
+  --taupe:      #5c4f42;
+  --cream:      #f0ebe4;
+  --white:      #ffffff;
+  --muted:      #888888;
+  --border:     rgba(255,255,255,0.08);
+  --font-sans:  'Inter', sans-serif;
+  --font-display: 'Bebas Neue', sans-serif;
+  --font-serif: 'Playfair Display', serif;
+  --ease:       cubic-bezier(0.4,0,0.2,1);
+}
+:root.light-mode {
+  --black:      #ffffff;
+  --charcoal:   #f0f0f0;
+  --dark:       #fafafa;
+  --white:      #0a0a0a;
+  --muted:      #555555;
+  --border:     rgba(10,10,10,0.12);
+}
+/* Body override */
+:root.light-mode body { background: #ffffff; color: #0a0a0a; }
+/* Nav text overrides */
+:root.light-mode .nav-link { color: rgba(10,10,10,0.7); }
+:root.light-mode .nav-link:hover { color: #0a0a0a; }
+:root.light-mode .logo-text { color: #0a0a0a; }
+:root.light-mode .nav-icon-btn { color: rgba(10,10,10,0.7); }
+:root.light-mode .nav-icon-btn:hover { color: #0a0a0a; }
+:root.light-mode .nav-header { background: rgba(255,255,255,0.94); border-bottom: 1px solid rgba(10,10,10,0.1); }
+/* Section text overrides */
+:root.light-mode .section-link { color: rgba(10,10,10,0.5); border-bottom-color: rgba(10,10,10,0.2); }
+:root.light-mode .section-link:hover { color: #0a0a0a; border-bottom-color: #0a0a0a; }
+:root.light-mode .category-pill { color: rgba(10,10,10,0.65); border-color: rgba(10,10,10,0.15); }
+:root.light-mode .category-pill:hover, :root.light-mode .category-pill.active { background: #0a0a0a; color: #fff; border-color: #0a0a0a; }
+/* Feature section */
+:root.light-mode .feature-split-content { background: #f0f0f0; }
+:root.light-mode .feature-body { color: rgba(10,10,10,0.65); }
+:root.light-mode .feature-list li { color: rgba(10,10,10,0.7); }
+/* Products */
+:root.light-mode .products-section { background: #fafafa; }
+:root.light-mode .product-image-wrap { background: #e8e8e8; }
+:root.light-mode .product-collection { color: #777; }
+/* Buttons */
+:root.light-mode .btn-primary { background: #0a0a0a; color: #fff; }
+:root.light-mode .btn-primary:hover { background: #C0392B; }
+:root.light-mode .btn-ghost { color: #0a0a0a; border-color: rgba(10,10,10,0.4); }
+:root.light-mode .btn-ghost:hover { background: rgba(10,10,10,0.08); border-color: #0a0a0a; }
+:root.light-mode .btn-outline-light { color: #ffffff; border-color: #ffffff; }
+/* Marquee */
+:root.light-mode .marquee-inner { color: rgba(10,10,10,0.18); }
+/* Newsletter */
+:root.light-mode .newsletter-section { background: #f0f0f0; }
+:root.light-mode .newsletter-subtitle { color: rgba(10,10,10,0.6); }
+:root.light-mode .newsletter-input-group { border-color: rgba(10,10,10,0.15); }
+:root.light-mode .newsletter-input { background: rgba(10,10,10,0.04); color: #0a0a0a; }
+:root.light-mode .newsletter-input::placeholder { color: rgba(10,10,10,0.35); }
+:root.light-mode .newsletter-disclaimer { color: rgba(10,10,10,0.4); }
+/* Footer */
+:root.light-mode .footer { background: #f0f0f0; border-top-color: rgba(10,10,10,0.1); }
+:root.light-mode .footer-tagline { color: #777; }
+:root.light-mode .social-link { color: rgba(10,10,10,0.4); }
+:root.light-mode .social-link:hover { color: #0a0a0a; }
+:root.light-mode .footer-group-title { color: rgba(10,10,10,0.45); }
+:root.light-mode .footer-links a { color: rgba(10,10,10,0.6); }
+:root.light-mode .footer-links a:hover { color: #0a0a0a; }
+:root.light-mode .footer-copyright { color: rgba(10,10,10,0.4); }
+:root.light-mode .footer-legal a { color: rgba(10,10,10,0.4); }
+:root.light-mode .footer-legal a:hover { color: rgba(10,10,10,0.8); }
+/* Scroll hint */
+:root.light-mode .hero-scroll-hint { color: rgba(10,10,10,0.4); }
+:root.light-mode .scroll-line { background: rgba(10,10,10,0.2); }
+:root.light-mode .color-dot.active { border-color: rgba(10,10,10,0.7); }
+html { scroll-behavior: smooth; }
+body {
+  font-family: var(--font-sans);
+  background: var(--black);
+  color: var(--white);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+img { display: block; width: 100%; height: 100%; object-fit: cover; }
+a { color: inherit; text-decoration: none; }
+button { cursor: pointer; border: none; background: none; font-family: inherit; }
+
+/* â”€â”€ ANNOUNCEMENT BAR â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+.announcement-bar {
+  background: var(--crimson);
+  height: 36px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+}
+.announcement-track {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  white-space: nowrap;
+  animation: marquee-scroll 22s linear infinite;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+}
+.announcement-track .dot { opacity: 0.5; }
+@keyframes marquee-scroll { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+/* â”€â”€ NAV HEADER â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+.nav-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(10,10,10,0.92);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--border);
+  transition: background 0.3s var(--ease);
+}
+:root.light-mode .nav-header {
+  background: rgba(255,255,255,0.92);
+}
+.nav-container {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 40px;
+  height: 68px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.nav-left, .nav-right {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  flex: 1;
+}
+.nav-right { justify-content: flex-end; }
+.nav-link {
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.75);
+  transition: color 0.2s;
+}
+:root.light-mode .nav-link { color: rgba(10,10,10,0.75); }
+:root.light-mode .nav-link:hover { color: #0a0a0a; }
+.nav-link:hover { color: var(--white); }
+.nav-logo {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+.logo-text {
+  font-family: var(--font-display);
+  font-size: 26px;
+  letter-spacing: 0.08em;
+  color: var(--white);
+}
+:root.light-mode .logo-text { color: #0a0a0a; }
+.logo-symbol {
+  font-size: 18px;
+  color: var(--crimson-l);
+  line-height: 1;
+}
+.nav-icon-btn {
+  color: rgba(255,255,255,0.75);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: color 0.2s;
+  position: relative;
+  background: transparent;
+  border: none;
+  font-size: 16px;
+}
+:root.light-mode .nav-icon-btn { color: rgba(10,10,10,0.75); }
+:root.light-mode .nav-icon-btn:hover { color: #0a0a0a; }
+.nav-icon-btn:hover { color: var(--white); }
+.cart-badge {
+  position: absolute;
+  top: -6px; right: -6px;
+  background: var(--crimson);
+  color: #fff;
+  font-size: 9px;
+  font-weight: 700;
+  width: 16px; height: 16px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.nav-mobile { display: none; }
+
+/* â”€â”€ BUTTONS â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 32px;
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  border-radius: 2px;
+  transition: all 0.25s var(--ease);
+  white-space: nowrap;
+}
+.btn-primary {
+  background: var(--white);
+  color: var(--black);
+}
+.btn-primary:hover {
+  background: var(--cream);
+  transform: translateY(-1px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.4);
+}
+.btn-ghost {
+  background: transparent;
+  color: var(--white);
+  border: 1px solid rgba(255,255,255,0.4);
+}
+:root.light-mode .btn-ghost { color: #0a0a0a; border-color: rgba(10,10,10,0.4); }
+:root.light-mode .btn-ghost:hover { background: rgba(10,10,10,0.08); border-color: #0a0a0a; }
+.btn-ghost:hover {
+  border-color: var(--white);
+  background: rgba(255,255,255,0.08);
+}
+.btn-outline-light {
+  background: transparent;
+  color: var(--white);
+  border: 1px solid var(--white);
+}
+.btn-outline-light:hover {
+  background: var(--white);
+  color: var(--black);
+}
+
+/* â”€â”€ HERO â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+.hero {
+  position: relative;
+  height: calc(100vh - 104px);
+  min-height: 600px;
+  overflow: hidden;
+}
+.hero-media {
+  position: absolute;
+  inset: 0;
+}
+.hero-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 20%;
+  transform: scale(1.04);
+  animation: hero-zoom 12s var(--ease) forwards;
+}
+@keyframes hero-zoom { to { transform: scale(1); } }
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    135deg,
+    rgba(0,0,0,0.72) 0%,
+    rgba(0,0,0,0.3) 60%,
+    rgba(139,26,26,0.15) 100%
+  );
+}
+.hero-content {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 0 80px;
+  max-width: 680px;
+}
+.hero-eyebrow {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--crimson-l);
+  margin-bottom: 20px;
+  opacity: 0;
+  animation: fade-up 0.7s 0.3s forwards;
+}
+.hero-title {
+  font-family: var(--font-display);
+  font-size: clamp(72px, 8vw, 120px);
+  line-height: 0.95;
+  letter-spacing: 0.02em;
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 24px;
+}
+.hero-title-line {
+  opacity: 0;
+  animation: fade-up 0.7s 0.5s forwards;
+}
+.hero-title-accent {
+  color: transparent;
+  -webkit-text-stroke: 2px rgba(255,255,255,0.85);
+  animation-delay: 0.65s;
+}
+.hero-subtitle {
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 1.7;
+  color: rgba(255,255,255,0.75);
+  margin-bottom: 36px;
+  opacity: 0;
+  animation: fade-up 0.7s 0.8s forwards;
+}
+.hero-ctas {
+  display: flex;
+  gap: 14px;
+  opacity: 0;
+  animation: fade-up 0.7s 1s forwards;
+}
+.hero-scroll-hint {
+  position: absolute;
+  bottom: 36px;
+  left: 80px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font-size: 11px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.4);
+  z-index: 2;
+}
+.scroll-line {
+  width: 48px;
+  height: 1px;
+  background: rgba(255,255,255,0.3);
+  position: relative;
+  overflow: hidden;
+}
+.scroll-line::after {
+  content: '';
+  position: absolute;
+  top: 0; left: -100%;
+  width: 100%; height: 100%;
+  background: var(--white);
+  animation: scroll-line 2s 1.5s infinite;
+}
+@keyframes scroll-line { to { left: 100%; } }
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(24px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* â”€â”€ SECTION SHARED â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+.section-wrapper {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 60px;
+}
+.section-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  margin-bottom: 40px;
+}
+.section-eyebrow {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--crimson-l);
+  margin-bottom: 8px;
+}
+.section-title {
+  font-family: var(--font-display);
+  font-size: clamp(36px, 4vw, 56px);
+  letter-spacing: 0.04em;
+  line-height: 1;
+}
+.section-link {
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.5);
+  transition: color 0.2s;
+  padding-bottom: 4px;
+  border-bottom: 1px solid rgba(255,255,255,0.2);
+}
+.section-link:hover { color: var(--white); border-bottom-color: var(--white); }
+
+/* â”€â”€ CATEGORIES â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+.categories-section {
+  padding: 48px 0;
+  border-bottom: 1px solid var(--border);
+}
+.categories-scroll {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.category-pill {
+  padding: 10px 22px;
+  border-radius: 100px;
+  border: 1px solid var(--border);
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  color: rgba(255,255,255,0.6);
+  transition: all 0.2s var(--ease);
+  white-space: nowrap;
+}
+.category-pill:hover, .category-pill.active {
+  background: var(--white);
+  color: var(--black);
+  border-color: var(--white);
+}
+
+/* â”€â”€ FEATURE SPLIT â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+.feature-split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 680px;
+}
+.feature-split-media {
+  position: relative;
+  overflow: hidden;
+}
+.feature-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s var(--ease);
+}
+.feature-split-media:hover .feature-img { transform: scale(1.04); }
+.feature-tag {
+  position: absolute;
+  top: 32px;
+  left: 32px;
+  background: var(--crimson);
+  color: #fff;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  padding: 6px 14px;
+  border-radius: 2px;
+}
+.feature-split-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 80px;
+  background: var(--charcoal);
+}
+.feature-eyebrow {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--crimson-l);
+  margin-bottom: 16px;
+}
+.feature-title {
+  font-family: var(--font-display);
+  font-size: clamp(48px, 5vw, 72px);
+  line-height: 0.95;
+  letter-spacing: 0.03em;
+  margin-bottom: 24px;
+}
+.feature-body {
+  font-size: 15px;
+  font-weight: 300;
+  line-height: 1.8;
+  color: rgba(255,255,255,0.65);
+  margin-bottom: 32px;
+  max-width: 420px;
+}
+.feature-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 40px;
+}
+.feature-list li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+  color: rgba(255,255,255,0.7);
+}
+.feature-icon {
+  color: var(--crimson-l);
+  font-size: 16px;
+  width: 20px;
+  flex-shrink: 0;
+}
+
+/* â”€â”€ PRODUCTS â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+.products-section {
+  padding: 100px 0;
+  background: var(--dark);
+}
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+.product-card {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.product-image-wrap {
+  position: relative;
+  aspect-ratio: 3/4;
+  overflow: hidden;
+  border-radius: 2px;
+  background: #1e1e1e;
+}
+.product-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: opacity 0.45s var(--ease), transform 0.6s var(--ease);
+}
+.product-img-back { opacity: 0; }
+.product-card:hover .product-img-front { opacity: 0; }
+.product-card:hover .product-img-back  { opacity: 1; }
+.product-card:hover .product-img { transform: scale(1.04); }
+.product-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: flex-end;
+  padding: 20px;
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+.product-card:hover .product-overlay { opacity: 1; }
+.quick-add-btn {
+  width: 100%;
+  padding: 12px;
+  background: rgba(255,255,255,0.95);
+  color: var(--black);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  border-radius: 2px;
+  transition: background 0.2s;
+}
+.quick-add-btn:hover { background: var(--white); }
+.product-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: var(--crimson);
+  color: #fff;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 4px 10px;
+  border-radius: 2px;
+}
+.product-info { display: flex; flex-direction: column; gap: 6px; }
+.product-colors {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+.color-dot {
+  width: 14px; height: 14px;
+  border-radius: 50%;
+  border: 2px solid transparent;
+  cursor: pointer;
+  transition: border-color 0.2s;
+}
+.color-dot.black { background: #111; }
+.color-dot.taupe  { background: #5c4f42; }
+.color-dot.crimson{ background: #8B1A1A; }
+.color-dot.active { border-color: rgba(255,255,255,0.7); }
+.product-name {
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+}
+.product-collection {
+  font-size: 12px;
+  color: var(--muted);
+  letter-spacing: 0.04em;
+}
+.product-price-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 4px;
+}
+.product-price {
+  font-size: 15px;
+  font-weight: 600;
+}
+.product-tag {
+  font-size: 11px;
+  color: var(--crimson-l);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+
+/* â”€â”€ MARQUEE â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+.marquee-section {
+  background: var(--charcoal);
+  padding: 28px 0;
+  overflow: hidden;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+.marquee-track { overflow: hidden; }
+.marquee-inner {
+  display: flex;
+  gap: 48px;
+  white-space: nowrap;
+  font-family: var(--font-display);
+  font-size: 28px;
+  letter-spacing: 0.12em;
+  color: rgba(255,255,255,0.2);
+  animation: marquee-scroll 18s linear infinite;
+}
+.marquee-sep { color: var(--crimson); }
+
+/* â”€â”€ EDITORIAL â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+.editorial-section {
+  position: relative;
+  height: 70vh;
+  min-height: 500px;
+  overflow: hidden;
+}
+.editorial-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+}
+.editorial-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.2) 70%);
+}
+.editorial-content {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 80px;
+  max-width: 620px;
+  z-index: 2;
+}
+.editorial-eyebrow {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--crimson-l);
+  margin-bottom: 16px;
+}
+.editorial-title {
+  font-family: var(--font-display);
+  font-size: clamp(52px, 6vw, 88px);
+  line-height: 0.95;
+  letter-spacing: 0.04em;
+  margin-bottom: 20px;
+}
+.editorial-body {
+  font-size: 15px;
+  font-weight: 300;
+  line-height: 1.8;
+  color: rgba(255,255,255,0.7);
+  margin-bottom: 32px;
+  max-width: 380px;
+}
+
+/* â”€â”€ COLLECTIONS â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+.collections-section {
+  padding: 100px 0;
+  background: var(--black);
+}
+.collections-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-rows: auto auto;
+  gap: 16px;
+}
+.collection-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 2px;
+  aspect-ratio: 3/4;
+}
+.collection-large {
+  grid-row: span 2;
+  aspect-ratio: auto;
+}
+.collection-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s var(--ease);
+}
+.collection-card:hover .collection-img { transform: scale(1.06); }
+.collection-info {
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  padding: 28px 24px 24px;
+  background: linear-gradient(transparent, rgba(0,0,0,0.85));
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+}
+.collection-name {
+  font-family: var(--font-display);
+  font-size: 28px;
+  letter-spacing: 0.04em;
+  line-height: 1;
+}
+.collection-link {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.7);
+  white-space: nowrap;
+  border-bottom: 1px solid rgba(255,255,255,0.3);
+  padding-bottom: 2px;
+  transition: color 0.2s;
+}
+.collection-link:hover { color: var(--white); border-bottom-color: var(--white); }
+
+/* â”€â”€ NEWSLETTER â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+.newsletter-section {
+  padding: 100px 40px;
+  background: var(--charcoal);
+  text-align: center;
+}
+.newsletter-wrapper { max-width: 600px; margin: 0 auto; }
+.newsletter-symbol {
+  font-size: 48px;
+  color: var(--crimson);
+  margin-bottom: 20px;
+  display: block;
+  animation: pulse-symbol 3s ease-in-out infinite;
+}
+@keyframes pulse-symbol {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.4; }
+}
+.newsletter-title {
+  font-family: var(--font-display);
+  font-size: clamp(40px, 5vw, 64px);
+  letter-spacing: 0.04em;
+  margin-bottom: 16px;
+}
+.newsletter-subtitle {
+  font-size: 15px;
+  font-weight: 300;
+  color: rgba(255,255,255,0.6);
+  line-height: 1.7;
+  margin-bottom: 36px;
+}
+.newsletter-input-group {
+  display: flex;
+  gap: 0;
+  border: 1px solid var(--border);
+  border-radius: 2px;
+  overflow: hidden;
+  margin-bottom: 14px;
+}
+.newsletter-input {
+  flex: 1;
+  padding: 16px 20px;
+  background: rgba(255,255,255,0.05);
+  border: none;
+  color: var(--white);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  outline: none;
+}
+.newsletter-input::placeholder { color: rgba(255,255,255,0.3); }
+.newsletter-btn { border-radius: 0; flex-shrink: 0; }
+.newsletter-disclaimer {
+  font-size: 11px;
+  color: rgba(255,255,255,0.35);
+  line-height: 1.6;
+}
+.newsletter-disclaimer a { text-decoration: underline; }
+
+/* â”€â”€ FOOTER â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+.footer {
+  background: var(--dark);
+  border-top: 1px solid var(--border);
+}
+.footer-inner {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 80px 60px 60px;
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 60px;
+}
+.footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+.footer-tagline {
+  font-size: 12px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 28px;
+}
+.footer-socials {
+  display: flex;
+  gap: 16px;
+}
+.social-link {
+  color: rgba(255,255,255,0.4);
+  transition: color 0.2s;
+}
+.social-link:hover { color: var(--white); }
+.footer-group-title {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.4);
+  margin-bottom: 20px;
+}
+.footer-links {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.footer-links a {
+  font-size: 13px;
+  color: rgba(255,255,255,0.55);
+  transition: color 0.2s;
+}
+.footer-links a:hover { color: var(--white); }
+.footer-bottom {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 24px 60px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.footer-copyright {
+  font-size: 12px;
+  color: rgba(255,255,255,0.3);
+}
+.footer-legal {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+.footer-legal a {
+  font-size: 12px;
+  color: rgba(255,255,255,0.3);
+  transition: color 0.2s;
+}
+.footer-legal a:hover { color: rgba(255,255,255,0.7); }
+
+/* â”€â”€ RESPONSIVE â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+@media (max-width: 1100px) {
+  .products-grid { grid-template-columns: repeat(2, 1fr); }
+  .footer-inner { grid-template-columns: 1fr 1fr; gap: 40px; }
+}
+@media (max-width: 768px) {
+  .nav-container { display: none; }
+  .nav-mobile {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+    height: 60px;
+  }
+  .mobile-icons { display: flex; gap: 16px; align-items: center; }
+  .hero-content { padding: 0 24px; }
+  .hero-scroll-hint { display: none; }
+  .section-wrapper { padding: 0 24px; }
+  .feature-split { grid-template-columns: 1fr; }
+  .feature-split-content { padding: 48px 24px; }
+  .collections-grid { grid-template-columns: 1fr; }
+  .collection-large { grid-row: auto; }
+  .footer-inner { grid-template-columns: 1fr; padding: 48px 24px; }
+  .footer-bottom { padding: 20px 24px; flex-direction: column; align-items: flex-start; }
+}
+
+</style>
+</head>
+<body>
+
+  <!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• ANNOUNCEMENT BAR â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+  <div class="announcement-bar" id="announcement-bar">
+    <div class="announcement-track">
+      <span>FREE SHIPPING ON ORDERS OVER $150</span>
+      <span class="dot">âˆž</span>
+      <span>NEW ARRIVALS: SNAP SERIES DROP NOW LIVE</span>
+      <span class="dot">âˆž</span>
+      <span>BUILT WITHOUT LIMITSâ„¢</span>
+      <span class="dot">âˆž</span>
+      <span>FREE SHIPPING ON ORDERS OVER $150</span>
+      <span class="dot">âˆž</span>
+      <span>NEW ARRIVALS: SNAP SERIES DROP NOW LIVE</span>
+      <span class="dot">âˆž</span>
+      <span>BUILT WITHOUT LIMITSâ„¢</span>
+      <span class="dot">âˆž</span>
+    </div>
+  </div>
+
+  <!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• STICKY NAV â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+  <header class="nav-header" id="nav-header">
+    <nav class="nav-container">
+      <div class="nav-left">
+        <a href="#" class="nav-link" id="nav-new">New</a>
+        <a href="#" class="nav-link" id="nav-men">Men</a>
+        <a href="#" class="nav-link" id="nav-women">Women</a>
+        <a href="#" class="nav-link" id="nav-collections">Collections</a>
+      </div>
+
+      <a href="#" class="nav-logo" id="nav-logo">
+        <span class="logo-text">ENFINITY</span>
+        <span class="logo-symbol">âˆž</span>
+      </a>
+
+      <div class="nav-right">
+        <a href="#" class="nav-link" id="nav-explore">Explore</a>
+        <button class="nav-icon-btn" id="nav-search" aria-label="Search">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+        </button>
+        <button class="nav-icon-btn" id="nav-account" aria-label="Account">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        </button>
+        <button class="nav-icon-btn cart-btn" id="nav-cart" aria-label="Cart">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="cart-badge">2</span>
+        </button>
+        <button class="nav-icon-btn theme-toggle" id="themeToggle" aria-label="Toggle Dark Mode">â˜¾</button>
+      </div>
+    </nav>
+
+    <!-- Mobile Nav -->
+    <div class="nav-mobile">
+      <a href="#" class="nav-logo mobile-logo">
+        <span class="logo-text">ENFINITY</span>
+        <span class="logo-symbol">âˆž</span>
+      </a>
+      <div class="mobile-icons">
+        <button class="nav-icon-btn" aria-label="Search">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+        </button>
+        <button class="nav-icon-btn cart-btn" aria-label="Cart">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="cart-badge">2</span>
+        </button>
+        <button class="nav-icon-btn hamburger-btn" id="hamburger" aria-label="Menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• HERO SECTION â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+  <section class="hero" id="hero">
+    <div class="hero-media">
+      <img 
+        src="Pic/AZ1x3dcDmUQq7Nexpig88g-AZ1x3dcD6_m5mb48JU6Q6Q.jpg.jpeg" 
+        alt="ENFINITY Snap Series â€” Model wearing signature snap-side track pants" 
+        class="hero-image"
+        id="hero-image"
+      />
+      <div class="hero-overlay"></div>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-eyebrow">New Drop Â· Spring/Summer 2026</div>
+      <h1 class="hero-title">
+        <span class="hero-title-line">Built Without</span>
+        <span class="hero-title-line hero-title-accent">Limitsâ„¢</span>
+      </h1>
+      <p class="hero-subtitle">
+        The Snap Series. Engineered for movement.<br/>Designed for the streets.
+      </p>
+      <div class="hero-ctas">
+        <a href="#" class="btn btn-primary" id="hero-cta-shop">Shop Men</a>
+        <a href="#" class="btn btn-ghost" id="hero-cta-women">Shop Women</a>
+      </div>
+    </div>
+
+    <div class="hero-scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• CATEGORY PILLS â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+  <section class="categories-section" id="popular-categories">
+    <div class="section-wrapper">
+      <div class="section-header">
+        <h2 class="section-title">Popular Categories</h2>
+      </div>
+      <div class="categories-scroll" id="categories-scroll">
+        <a href="#" class="category-pill active" id="cat-tracksuits">Tracksuits</a>
+        <a href="#" class="category-pill" id="cat-pants">Track Pants</a>
+        <a href="#" class="category-pill" id="cat-hoodies">Hoodies</a>
+        <a href="#" class="category-pill" id="cat-joggers">Joggers</a>
+        <a href="#" class="category-pill" id="cat-tees">Tees</a>
+        <a href="#" class="category-pill" id="cat-shorts">Shorts</a>
+        <a href="#" class="category-pill" id="cat-accessories">Accessories</a>
+        <a href="#" class="category-pill" id="cat-limited">Limited Drops</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• FEATURE SPLIT â€” SNAP SERIES â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+  <section class="feature-split" id="snap-series">
+    <div class="feature-split-media">
+      <img 
+        src="Pic/Untitled design (14).png" 
+        alt="ENFINITY Snap Series â€” Close up detail of snap-side track pants with crimson inner lining" 
+        class="feature-img"
+        id="snap-series-image"
+      />
+      <div class="feature-tag">Just Dropped</div>
+    </div>
+    <div class="feature-split-content">
+      <div class="feature-eyebrow">The Snap Series</div>
+      <h2 class="feature-title">Every Day<br/>In Motion</h2>
+      <p class="feature-body">
+        Crafted from our signature performance-flex fabrication, the Snap Series redefines the track pant. 
+        Snap-off side panels reveal a crimson inner lining â€” designed to transform from training to the streets in seconds.
+      </p>
+      <ul class="feature-list">
+        <li>
+          <span class="feature-icon">âˆž</span>
+          <span>Performance flex fabrication</span>
+        </li>
+        <li>
+          <span class="feature-icon">âˆž</span>
+          <span>Full-length snap-off side panels</span>
+        </li>
+        <li>
+          <span class="feature-icon">âˆž</span>
+          <span>Crimson inner contrast lining</span>
+        </li>
+        <li>
+          <span class="feature-icon">âˆž</span>
+          <span>Embossed infinity logo detail</span>
+        </li>
+      </ul>
+      <a href="#" class="btn btn-primary" id="snap-series-cta">Shop Snap Series</a>
+    </div>
+  </section>
+
+  <!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• NEW ARRIVALS GRID â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+  <section class="products-section" id="new-arrivals">
+    <div class="section-wrapper">
+      <div class="section-header">
+        <div>
+          <div class="section-eyebrow">Fresh Off the Line</div>
+          <h2 class="section-title">New Arrivals</h2>
+        </div>
+        <a href="#" class="section-link" id="view-all-arrivals">View All â†’</a>
+      </div>
+
+      <div class="products-grid" id="products-grid">
+
+        <!-- Product 1 -->
+        <div class="product-card" id="product-snap-pants">
+          <div class="product-image-wrap">
+            <img src="Pic/AZ1xRsDEEZuaEB-o8AKfFw-AZ1xRsDE2AsEXyEMCin5KA.jpg.jpeg" 
+                 alt="ENFINITY Snap Track Pant â€” Arch Logo Black" 
+                 class="product-img product-img-front" />
+            <img src="Pic/AZ1xRnH6mBJXb-L-1964xA-AZ1xRnH6O7jadGaLk20h4Q.jpg.jpeg" 
+                 alt="ENFINITY Snap Track Pant â€” Back view" 
+                 class="product-img product-img-back" />
+            <div class="product-overlay">
+              <button class="quick-add-btn" id="quick-add-snap">Quick Add</button>
+            </div>
+            <div class="product-badge">New</div>
+          </div>
+          <div class="product-info">
+            <div class="product-colors">
+              <span class="color-dot black active" title="Black"></span>
+              <span class="color-dot taupe" title="Taupe"></span>
+              <span class="color-dot crimson" title="Crimson"></span>
+            </div>
+            <h3 class="product-name">Snap Track Pant</h3>
+            <span class="product-collection">Snap Series</span>
+            <div class="product-price-row">
+              <span class="product-price">$148</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="product-card" id="product-arch-jogger">
+          <div class="product-image-wrap">
+            <img src="Pic/AZ1xRnH6mBJXb-L-1964xA-AZ1xRnH6O7jadGaLk20h4Q.jpg.jpeg" 
+                 alt="ENFINITY Arch Logo Jogger" 
+                 class="product-img product-img-front" />
+            <div class="product-overlay">
+              <button class="quick-add-btn" id="quick-add-arch">Quick Add</button>
+            </div>
+            <div class="product-badge new">Best Seller</div>
+          </div>
+          <div class="product-info">
+            <div class="product-colors">
+              <span class="color-dot black active" title="Black"></span>
+            </div>
+            <h3 class="product-name">Arch Logo Jogger</h3>
+            <span class="product-collection">Core Collection</span>
+            <div class="product-price-row">
+              <span class="product-price">$128</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="product-card" id="product-snap-set">
+          <div class="product-image-wrap">
+            <img src="Pic/AZ1xRsDEEZuaEB-o8AKfFw-AZ1xRsDE2AsEXyEMCin5KA.jpg.jpeg" 
+                 alt="ENFINITY Snap Set Matching Set" 
+                 class="product-img product-img-front" />
+            <div class="product-overlay">
+              <button class="quick-add-btn" id="quick-add-set">Quick Add</button>
+            </div>
+          </div>
+          <div class="product-info">
+            <div class="product-colors">
+              <span class="color-dot black active" title="Black"></span>
+            </div>
+            <h3 class="product-name">Enfinity Snap Set</h3>
+            <span class="product-collection">Matching Sets</span>
+            <div class="product-price-row">
+              <span class="product-price">$268</span>
+              <span class="product-tag">Save $28</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 4 â€” placeholder card with editorial image -->
+        <div class="product-card" id="product-snap-taupe">
+          <div class="product-image-wrap">
+            <img src="Pic/AZ1x3dcDmUQq7Nexpig88g-AZ1x3dcD6_m5mb48JU6Q6Q.jpg.jpeg" 
+                 alt="ENFINITY Snap Series Taupe Colorway â€” 3 angle view" 
+                 class="product-img product-img-front" />
+            <div class="product-overlay">
+              <button class="quick-add-btn" id="quick-add-taupe">Quick Add</button>
+            </div>
+            <div class="product-badge">New</div>
+          </div>
+          <div class="product-info">
+            <div class="product-colors">
+              <span class="color-dot taupe active" title="Taupe"></span>
+              <span class="color-dot crimson" title="Crimson"></span>
+            </div>
+            <h3 class="product-name">Snap Pant â€” Taupe/Crimson</h3>
+            <span class="product-collection">Snap Series</span>
+            <div class="product-price-row">
+              <span class="product-price">$148</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• BRAND STATEMENT MARQUEE â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+  <section class="marquee-section" id="brand-marquee">
+    <div class="marquee-track">
+      <div class="marquee-inner">
+        <span>BUILT WITHOUT LIMITS</span>
+        <span class="marquee-sep">âˆž</span>
+        <span>SNAP SERIES</span>
+        <span class="marquee-sep">âˆž</span>
+        <span>ENGINEERED TO MOVE</span>
+        <span class="marquee-sep">âˆž</span>
+        <span>STYLED FOR LIFE</span>
+        <span class="marquee-sep">âˆž</span>
+        <span>BUILT WITHOUT LIMITS</span>
+        <span class="marquee-sep">âˆž</span>
+        <span>SNAP SERIES</span>
+        <span class="marquee-sep">âˆž</span>
+        <span>ENGINEERED TO MOVE</span>
+        <span class="marquee-sep">âˆž</span>
+        <span>STYLED FOR LIFE</span>
+        <span class="marquee-sep">âˆž</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• EDITORIAL FULL-BLEED â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+  <section class="editorial-section" id="editorial">
+    <div class="editorial-media">
+      <img 
+        src="Pic/AZ1xRsDEEZuaEB-o8AKfFw-AZ1xRsDE2AsEXyEMCin5KA.jpg.jpeg" 
+        alt="ENFINITY Editorial â€” Back logo detail" 
+        class="editorial-img"
+        id="editorial-image"
+      />
+      <div class="editorial-overlay"></div>
+    </div>
+    <div class="editorial-content">
+      <div class="editorial-eyebrow">A New Perspective On</div>
+      <h2 class="editorial-title">Performance<br/>Apparelâ„¢</h2>
+      <p class="editorial-body">
+        From the training floor to the rooftop â€” ENFINITY is built for the movement that defines you.
+      </p>
+      <a href="#" class="btn btn-outline-light" id="editorial-cta">Our Story</a>
+    </div>
+  </section>
+
+  <!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• COLLECTIONS SHOWCASE â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+  <section class="collections-section" id="collections">
+    <div class="section-wrapper">
+      <div class="section-header">
+        <div>
+          <div class="section-eyebrow">Explore</div>
+          <h2 class="section-title">The Collections</h2>
+        </div>
+      </div>
+      <div class="collections-grid" id="collections-grid">
+
+        <div class="collection-card collection-large" id="collection-snap">
+          <div class="collection-media">
+            <img src="Pic/Untitled design (14).png" alt="Snap Series Collection" class="collection-img" />
+          </div>
+          <div class="collection-info">
+            <h3 class="collection-name">Snap Series</h3>
+            <a href="#" class="collection-link" id="collection-snap-link">Shop Now â†’</a>
+          </div>
+        </div>
+
+        <div class="collection-card" id="collection-arch">
+          <div class="collection-media">
+            <img src="Pic/AZ1xRnH6mBJXb-L-1964xA-AZ1xRnH6O7jadGaLk20h4Q.jpg.jpeg" alt="Arch Logo Collection" class="collection-img" />
+          </div>
+          <div class="collection-info">
+            <h3 class="collection-name">Arch Collection</h3>
+            <a href="#" class="collection-link" id="collection-arch-link">Shop Now â†’</a>
+          </div>
+        </div>
+
+        <div class="collection-card" id="collection-core">
+          <div class="collection-media">
+            <img src="Pic/AZ1x3dcDmUQq7Nexpig88g-AZ1x3dcD6_m5mb48JU6Q6Q.jpg.jpeg" alt="Core Collection" class="collection-img" />
+          </div>
+          <div class="collection-info">
+            <h3 class="collection-name">Core Collection</h3>
+            <a href="#" class="collection-link" id="collection-core-link">Shop Now â†’</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• NEWSLETTER â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+  <section class="newsletter-section" id="newsletter">
+    <div class="newsletter-wrapper">
+      <div class="newsletter-symbol">âˆž</div>
+      <h2 class="newsletter-title">The Rise. The Shine.</h2>
+      <p class="newsletter-subtitle">
+        A new perspective in your inbox. Stay connected on drops, events, and exclusive launches.
+      </p>
+      <form class="newsletter-form" id="newsletter-form" onsubmit="return false;">
+        <div class="newsletter-input-group">
+          <input 
+            type="email" 
+            id="newsletter-email"
+            class="newsletter-input" 
+            placeholder="Your email address" 
+            aria-label="Email address for newsletter"
+          />
+          <button type="submit" class="btn btn-primary newsletter-btn" id="newsletter-submit">Subscribe</button>
+        </div>
+        <p class="newsletter-disclaimer">
+          By subscribing, you agree to our <a href="#">Privacy Policy</a>. Unsubscribe at any time.
+        </p>
+      </form>
+    </div>
+  </section>
+
+  <!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• FOOTER â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+  <footer class="footer" id="footer">
+    <div class="footer-inner">
+
+      <div class="footer-brand">
+        <a href="#" class="footer-logo">
+          <span class="logo-text">ENFINITY</span>
+          <span class="logo-symbol">âˆž</span>
+        </a>
+        <p class="footer-tagline">Built Without Limitsâ„¢</p>
+        <div class="footer-socials">
+          <a href="#" class="social-link" id="social-instagram" aria-label="Instagram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.5" fill="currentColor"/></svg>
+          </a>
+          <a href="#" class="social-link" id="social-tiktok" aria-label="TikTok">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.87a8.18 8.18 0 0 0 4.78 1.52V7a4.84 4.84 0 0 1-1.01-.31z"/></svg>
+          </a>
+          <a href="#" class="social-link" id="social-twitter" aria-label="Twitter/X">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+          <a href="#" class="social-link" id="social-youtube" aria-label="YouTube">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.95 1.96C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58zM9.75 15.02V8.98L15.5 12l-5.75 3.02z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-links-group">
+        <h4 class="footer-group-title">Support</h4>
+        <ul class="footer-links">
+          <li><a href="#" id="footer-faq">FAQ</a></li>
+          <li><a href="#" id="footer-contact">Contact Us</a></li>
+          <li><a href="#" id="footer-orders">Order Status</a></li>
+          <li><a href="#" id="footer-returns">Returns</a></li>
+          <li><a href="#" id="footer-shipping">Shipping</a></li>
+          <li><a href="#" id="footer-gift-card">Gift Cards</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-group">
+        <h4 class="footer-group-title">Company</h4>
+        <ul class="footer-links">
+          <li><a href="#" id="footer-story">Our Story</a></li>
+          <li><a href="#" id="footer-journal">Journal</a></li>
+          <li><a href="#" id="footer-stores">Store Locator</a></li>
+          <li><a href="#" id="footer-impact">Impact</a></li>
+          <li><a href="#" id="footer-design">Design Philosophy</a></li>
+          <li><a href="#" id="footer-careers">Careers</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-group">
+        <h4 class="footer-group-title">Community</h4>
+        <ul class="footer-links">
+          <li><a href="#" id="footer-refer">Refer a Friend</a></li>
+          <li><a href="#" id="footer-rewards">Birthday Rewards</a></li>
+          <li><a href="#" id="footer-events">Events</a></li>
+          <li><a href="#" id="footer-catalog">Digital Catalog</a></li>
+          <li><a href="#" id="footer-press">Press Inquiries</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p class="footer-copyright">Â© 2026 ENFINITY, Inc. All Rights Reserved.</p>
+      <div class="footer-legal">
+        <a href="#" id="footer-terms">Terms of Use</a>
+        <a href="#" id="footer-privacy">Privacy Policy</a>
+        <a href="#" id="footer-cookies">Cookie Policy</a>
+        <a href="#" id="footer-accessibility">Accessibility</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+// â”€â”€ NAV SCROLL EFFECT â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+const navHeader = document.getElementById('nav-header');
+function updateNavBg() {
+  const isLight = document.documentElement.classList.contains('light-mode');
+  if (window.scrollY > 60) {
+    navHeader.style.background = isLight ? 'rgba(255,255,255,0.98)' : 'rgba(10,10,10,0.97)';
+  } else {
+    navHeader.style.background = '';
+  }
+}
+window.addEventListener('scroll', updateNavBg);
+
+// â”€â”€ CATEGORY PILLS â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+document.querySelectorAll('.category-pill').forEach(pill => {
+  pill.addEventListener('click', e => {
+    document.querySelectorAll('.category-pill').forEach(p => p.classList.remove('active'));
+    e.currentTarget.classList.add('active');
+  });
+});
+
+// â”€â”€ COLOR SWATCHES â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+document.querySelectorAll('.product-colors').forEach(group => {
+  group.querySelectorAll('.color-dot').forEach(dot => {
+    dot.addEventListener('click', e => {
+      group.querySelectorAll('.color-dot').forEach(d => d.classList.remove('active'));
+      e.currentTarget.classList.add('active');
+    });
+  });
+});
+
+// â”€â”€ NEWSLETTER FORM â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+const newsletterForm = document.getElementById('newsletter-form');
+if (newsletterForm) {
+  newsletterForm.addEventListener('submit', e => {
+    e.preventDefault();
+    const input = document.getElementById('newsletter-email');
+    const btn   = document.getElementById('newsletter-submit');
+    if (input && input.value.includes('@')) {
+      btn.textContent = 'âœ“ Subscribed!';
+      btn.style.background = '#2ecc71';
+      btn.style.color = '#fff';
+      input.value = '';
+      setTimeout(() => {
+        btn.textContent = 'Subscribe';
+        btn.style.background = '';
+        btn.style.color = '';
+      }, 3000);
+    }
+  });
+}
+
+// â”€â”€ INTERSECTION OBSERVER FADE-INS â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.style.opacity = '1';
+      entry.target.style.transform = 'translateY(0)';
+    }
+  });
+}, { threshold: 0.1 });
+
+document.querySelectorAll('.product-card, .collection-card, .feature-split-content').forEach(el => {
+  el.style.opacity = '0';
+  el.style.transform = 'translateY(32px)';
+  el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+  observer.observe(el);
+});
+
+// â”€â”€ QUICK ADD FEEDBACK â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+document.querySelectorAll('.quick-add-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const original = btn.textContent;
+    btn.textContent = 'Added âœ“';
+    btn.style.background = '#2ecc71';
+    setTimeout(() => {
+      btn.textContent = original;
+      btn.style.background = '';
+    }, 1800);
+  });
+});
+
+// â”€â”€ THEME TOGGLE â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+const themeToggle = document.getElementById('themeToggle');
+const root = document.documentElement;
+if (themeToggle) {
+  themeToggle.addEventListener('click', () => {
+    root.classList.toggle('light-mode');
+    themeToggle.textContent = root.classList.contains('light-mode') ? 'â˜€' : 'â˜¾';
+    updateNavBg();
+  });
+}
+
+</script>
+</body>
+</html>
+
+

@@ -1,0 +1,13 @@
+{
+  "name": "enfinity-brand",
+  "version": "1.0.0",
+  "description": "Premium streetwear brand website",
+  "main": "index.html",
+  "scripts": {
+    "start": "serve .",
+    "dev": "serve ."
+  },
+  "dependencies": {
+    "serve": "^14.2.4"
+  }
+}
